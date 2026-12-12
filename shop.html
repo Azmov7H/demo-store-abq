@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>المجموعة — عَبق</title>
+<meta name="theme-color" content="#08070A">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts/amiri.css">
+<link rel="stylesheet" href="assets/fonts/messiri.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<header class="nav scrolled" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="index.html"><span class="brand__t">عَبق</span><span class="brand__l" dir="ltr">ABQ</span></a>
+    <nav class="nav__links"><a href="shop.html" aria-current="page">المجموعة</a><a href="index.html#pyr">الهرم العطري</a><a href="index.html#story">الحكاية</a><a href="index.html#news">تواصل</a></nav>
+    <div class="nav__actions">
+      <button class="cartbtn" data-cart-open aria-label="السلة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M6 7h12l-1.2 12.2a1 1 0 0 1-1 .8H8.2a1 1 0 0 1-1-.8L6 7Z"/><path d="M9.2 9V6.4a2.8 2.8 0 0 1 5.6 0V9"/></svg><span class="cartbtn__n" data-cart-count>0</span></button>
+      <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true"><a href="shop.html">المجموعة</a><a href="index.html#pyr">الهرم العطري</a><a href="index.html#story">الحكاية</a><a href="index.html#news">تواصل</a></div>
+
+<main class="page">
+  <header class="phead">
+    <p class="kick">EAU DE PARFUM</p>
+    <h1>المجموعة</h1>
+    <p>أربع ريحات، تركيز ٢٠٪، وثبات ٦–٨ ساعات. كل زجاجة ٥٠ مل بعلبة هدية.</p>
+  </header>
+  <div class="pfilters">
+    <button class="pf on" data-f="all">الكل</button>
+    <button class="pf" data-f="شرقي">شرقي</button>
+    <button class="pf" data-f="زهري">زهري</button>
+    <button class="pf" data-f="مسك">مسك</button>
+  </div>
+  <div class="shopgrid"><div class="grid" id="shopGrid"></div></div>
+</main>
+
+<footer class="foot">
+  <svg class="foot__orn" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 2l6 8 10 2-7 8 1 10-10-4-10 4 1-10-7-8 10-2z" stroke="currentColor" stroke-width="1"/></svg>
+  <div class="foot__grid">
+    <div class="foot__col"><h4>المتجر</h4><a href="shop.html">المجموعة</a><a href="index.html#pyr">الهرم العطري</a></div>
+    <div class="foot__col"><h4>المساعدة</h4><a href="#">الشحن</a><a href="#">الاستبدال</a><a href="#">تواصل</a></div>
+    <div class="foot__col"><h4>تابعنا</h4><a href="#">إنستجرام</a><a href="#">بينتريست</a></div>
+    <div class="foot__col"><h4>الورشة</h4><a href="#">القاهرة — المعادي</a></div>
+  </div>
+  <div class="foot__bottom">© 2026 عَبق — متجر تجريبي للعرض فقط</div>
+</footer>
+
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="السلة">
+  <header class="drawer__head"><h3>السلة <span class="drawer__n" data-cart-count>0</span></h3><button class="drawer__close" data-cart-close aria-label="إغلاق">✕</button></header>
+  <div class="drawer__body" id="drawerBody"></div>
+  <footer class="drawer__foot">
+    <div class="drawer__row"><span>الإجمالي</span><span id="cartTotal">0 ج.م</span></div>
+    <p class="drawer__note">نسخة تجريبية — مفيش دفع حقيقي ولا شحن</p>
+    <button class="btn btn--solid btn--full" id="checkoutBtn">إتمام الطلب</button>
+  </footer>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/app.js"></script>
+<script>
+const FAM={noir:'شرقي',rose:'زهري',amber:'شرقي',musk:'مسك'};
+const sg=document.getElementById('shopGrid');
+function render(f='all'){
+  const list=f==='all'?PRODUCTS:PRODUCTS.filter(p=>FAM[p.id]===f);
+  sg.innerHTML=list.map(card).join('');
+  sg.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
+}
+render();
+document.querySelectorAll('.pf').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.pf').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on'); render(b.dataset.f);
+}));
+</script>
+</body>
+</html>

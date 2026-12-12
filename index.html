@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عَبق — عطور شرقية</title>
+<meta name="description" content="عَبق: عطور شرقية بتركيز EDP، معمولة في القاهرة. أربع ريحات: نوار، روز، أمبر، ومسك.">
+<meta name="theme-color" content="#08070A">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Amiri/arabic-1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/amiri.css">
+<link rel="stylesheet" href="assets/fonts/messiri.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="index.html"><span class="brand__t">عَبق</span><span class="brand__l" dir="ltr">ABQ</span></a>
+    <nav class="nav__links" aria-label="التنقل"><a href="shop.html">المجموعة</a><a href="index.html#pyr">الهرم العطري</a><a href="index.html#story">الحكاية</a><a href="index.html#news">تواصل</a></nav>
+    <div class="nav__actions">
+      <button class="cartbtn" data-cart-open aria-label="السلة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M6 7h12l-1.2 12.2a1 1 0 0 1-1 .8H8.2a1 1 0 0 1-1-.8L6 7Z"/><path d="M9.2 9V6.4a2.8 2.8 0 0 1 5.6 0V9"/></svg>
+        <span class="cartbtn__n" data-cart-count>0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true"><a href="shop.html">المجموعة</a><a href="index.html#pyr">الهرم العطري</a><a href="index.html#story">الحكاية</a><a href="index.html#news">تواصل</a></div>
+
+<main>
+  <section class="hero">
+    <svg class="hero__orn" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+      <path d="M20 2l6 8 10 2-7 8 1 10-10-4-10 4 1-10-7-8 10-2z" stroke="currentColor" stroke-width="1"/>
+      <circle cx="20" cy="19" r="4" stroke="currentColor" stroke-width="1"/>
+    </svg>
+    <p class="kick">EAU DE PARFUM · CAIRO</p>
+    <h1>ريحة بتفضل<br><span>بعد ما تمشي</span></h1>
+    <p class="hero__lede">عطور شرقية بتركيز ٢٠٪، معمولة في القاهرة من زيوت مستوردة. أربع ريحات، كل واحدة بحكاية ومزاج مختلف.</p>
+    <div class="hero__cta">
+      <a class="btn btn--solid" href="shop.html">شوف المجموعة</a>
+      <a class="btn" href="#pyr">الهرم العطري</a>
+    </div>
+    <div class="hero__frame">
+      <img src="assets/img/hero.jpg" alt="زجاجة عطر عَبق نوار على حجر أسود مع دخان">
+      <p class="hero__cap">عَبق نوار — عود ومسك</p>
+    </div>
+  </section>
+
+  <section class="sec" id="shop">
+    <div class="sec__head reveal">
+      <p class="kick">المجموعة</p>
+      <h2>أربع ريحات</h2>
+      <p>كل عطر ٥٠ مل بتركيز EDP، وثبات من ٦ لـ ٨ ساعات على البشرة.</p>
+    </div>
+    <div class="grid" id="productGrid"></div>
+  </section>
+
+  <section class="sec" id="pyr" style="padding-top:0">
+    <div class="sec__head reveal">
+      <p class="kick">الهرم العطري</p>
+      <h2>إزاي الريحة بتتغير</h2>
+    </div>
+    <div class="pyr reveal">
+      <div class="pyr__tabs" role="tablist">
+        <button class="pyr__tab on" data-p="0" role="tab" aria-selected="true">المقدمة</button>
+        <button class="pyr__tab" data-p="1" role="tab" aria-selected="false">القلب</button>
+        <button class="pyr__tab" data-p="2" role="tab" aria-selected="false">القاعدة</button>
+      </div>
+      <div class="pyr__body">
+        <p class="pyr__t" id="pyrT">—</p>
+        <p class="pyr__d" id="pyrD">—</p>
+        <div class="pyr__notes" id="pyrN"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote">
+    <p>«العطر مش حاجة بتحطها، ده حاجة بتفضل في المكان بعد ما تمشي منه.»</p>
+    <small>من دفتر العلامة</small>
+  </section>
+
+  <section class="sec" id="story">
+    <div class="sec__head reveal">
+      <p class="kick">الحكاية</p>
+      <h2>معمول في القاهرة</h2>
+      <p style="max-width:52ch">بنستورد الزيوت العطرية من غراس وفرنسا، وبنركّب ونعبّي في ورشة صغيرة في القاهرة. كل دفعة ٣٠٠ زجاجة، وبتتساب أسبوعين ترتاح قبل الشحن — عشان الريحة تستقر.</p>
+    </div>
+  </section>
+
+  <section class="news" id="news">
+    <h2>اعرف لما الدفعة الجديدة تنزل</h2>
+    <p>رسالة واحدة كل دفعة، مفيش أكتر.</p>
+    <form onsubmit="return false">
+      <input type="email" placeholder="بريدك الإلكتروني" aria-label="البريد الإلكتروني" required>
+      <button class="btn" type="submit">سجّل</button>
+    </form>
+    <p class="news__fine">متجر تجريبي — مفيش اشتراك حقيقي ولا دفع.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <svg class="foot__orn" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 2l6 8 10 2-7 8 1 10-10-4-10 4 1-10-7-8 10-2z" stroke="currentColor" stroke-width="1"/></svg>
+  <div class="foot__grid">
+    <div class="foot__col"><h4>المتجر</h4><a href="shop.html">المجموعة</a><a href="index.html#pyr">الهرم العطري</a></div>
+    <div class="foot__col"><h4>المساعدة</h4><a href="#">الشحن</a><a href="#">الاستبدال</a><a href="#">تواصل</a></div>
+    <div class="foot__col"><h4>تابعنا</h4><a href="#">إنستجرام</a><a href="#">بينتريست</a></div>
+    <div class="foot__col"><h4>الورشة</h4><a href="#">القاهرة — المعادي</a></div>
+  </div>
+  <div class="foot__bottom">© 2026 عَبق — متجر تجريبي للعرض فقط</div>
+</footer>
+
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="السلة">
+  <header class="drawer__head"><h3>السلة <span class="drawer__n" data-cart-count>0</span></h3><button class="drawer__close" data-cart-close aria-label="إغلاق">✕</button></header>
+  <div class="drawer__body" id="drawerBody"></div>
+  <footer class="drawer__foot">
+    <div class="drawer__row"><span>الإجمالي</span><span id="cartTotal">0 ج.م</span></div>
+    <p class="drawer__note">نسخة تجريبية — مفيش دفع حقيقي ولا شحن</p>
+    <button class="btn btn--solid btn--full" id="checkoutBtn">إتمام الطلب</button>
+  </footer>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
